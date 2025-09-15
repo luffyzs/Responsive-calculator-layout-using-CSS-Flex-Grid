@@ -1,0 +1,24 @@
+🧮 Calculator
+
+A simple Calculator Web App built with HTML, CSS, and JavaScript.
+It allows users to perform basic arithmetic operations with a clean and responsive design.
+
+🚀 Features
+
+Perform Addition, Subtraction, Multiplication, Division
+
+Grid-based layout for better UI
+
+Hover effects for interactive buttons
+
+Equals (=) button with unique styling
+
+Real-time calculation display
+
+🛠️ Technologies Used
+
+HTML5 → Structure
+
+CSS3 → Styling & hover effects
+
+JavaScript (Vanilla JS) → Calculator logic

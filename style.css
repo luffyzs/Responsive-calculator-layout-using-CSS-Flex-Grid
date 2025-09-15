@@ -1,0 +1,51 @@
+
+
+.items {
+    background-color: black;
+    margin: auto;
+    position: relative;
+    width: 350px;
+    height: 300px;
+    border-radius: 5px;
+    top: 100px;
+    display: grid;
+    gap: 5px;
+    padding: 20px;
+}
+
+.calc {
+    display: flex;
+    justify-content: space-between;
+    gap: 5px;
+}
+
+.calc input {
+    width: 100%;
+    border: 1px solid;
+    text-align: end;
+    border-radius: 5px;
+    font-size: 40px;
+}
+
+/* Buttons general style */
+.calc button {
+    width: 25%;
+    font-size: 20px;
+    border: none;
+    border-radius: 5px;
+}
+
+/* General hover for all buttons */
+.calc button:hover {
+    background-color: #bbbbc2;
+}
+
+/* Equals button normal state */
+.calc button.equals {
+    background-color: #7c76e6;
+}
+
+/* Equals button hover (placed last to override general hover) */
+.calc button.equals:hover {
+    background-color: #b2affe;
+}
